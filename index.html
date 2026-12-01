@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANT码工具 隐私政策</title>
+<style>
+  body { margin:0; background:#0d1117; color:#e6edf3;
+         font-family:"Microsoft YaHei","PingFang SC",sans-serif; line-height:1.8; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .sub { color:#8b949e; font-size:13px; margin-bottom:28px; }
+  h2 { font-size:18px; color:#f59e0b; margin:28px 0 8px; }
+  p, li { font-size:15px; }
+  ul { padding-left:22px; }
+  table { border-collapse:collapse; width:100%; margin:8px 0; font-size:14px; }
+  th, td { border:1px solid #30363d; padding:8px 10px; text-align:left; }
+  th { background:#161b22; }
+  code { background:#161b22; padding:1px 6px; border-radius:4px; font-size:13px; }
+  a { color:#58a6ff; }
+  .note { background:#161b22; border-left:3px solid #f59e0b; padding:10px 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ANT码工具 隐私政策</h1>
+  <div class="sub">版本 1.0 · 生效日期：2026 年 12 月 1 日 · 适用应用：ANT码工具（包名 com.lhce.codetool）</div>
+
+  <p>ANT码工具（以下简称“本应用”）是一款完全离线运行的二维码 / 条形码工具。我们深知个人信息对您的重要性，本政策如实说明本应用如何处理与您有关的信息。请您在使用前仔细阅读。</p>
+
+  <h2>一、我们收集哪些个人信息</h2>
+  <div class="note"><b>本应用不收集任何个人信息。</b>所有生成与识别都在您的手机本地完成，任何数据都不会被上传、共享或出售。</div>
+  <p>具体而言，本应用：</p>
+  <ul>
+    <li>不要求注册、登录，没有账号体系；</li>
+    <li>不收集设备标识符（IMEI / OAID / Android ID / MAC 地址等）、位置信息、通讯录、短信、通话记录、相册列表、剪贴板内容或应用列表；</li>
+    <li>不包含任何用户行为统计、广告投放或崩溃上报功能。</li>
+  </ul>
+
+  <h2>二、系统权限及用途</h2>
+  <table>
+    <tr><th>权限</th><th>何时申请</th><th>用途</th></tr>
+    <tr><td>相机（CAMERA）</td><td>仅在您进入「扫描」页时</td>
+        <td>读取画面中二维码 / 条形码的内容。画面只在手机内存中实时处理，不保存、不上传；离开页面即释放相机。</td></tr>
+    <tr><td>振动（VIBRATE）</td><td>安装时自动授予（普通权限）</td>
+        <td>扫码成功时短振一次，提示识别完成。</td></tr>
+    <tr><td>存储（WRITE_EXTERNAL_STORAGE）</td><td>仅 Android 9 及以下系统，且仅在您点击「保存到相册」时</td>
+        <td>把生成的码图片写入系统相册。Android 10 及以上系统不需要此权限。本应用从不读取您的相册。</td></tr>
+  </table>
+  <p>您可以随时在系统「设置 → 应用 → ANT码工具 → 权限」中关闭相机权限；关闭后仍可使用「生成」「图片」「知识」三个页面。</p>
+
+  <h2>三、网络与第三方 SDK</h2>
+  <ul>
+    <li><b>本应用未申请联网权限（android.permission.INTERNET）</b>，在技术上无法发起任何网络连接，扫描与识别的结果不可能被传输出去。</li>
+    <li>本应用不集成统计、广告、推送、崩溃上报、地图、支付等任何第三方 SDK。</li>
+    <li>本应用内置开源解码库 ZXing（Apache License 2.0），该库只在本机进行编码与解码运算，不联网、不收集任何信息。</li>
+    <li>当您在应用内点击“隐私政策”链接，或在扫描结果中点击“打开”网址时，会调用您手机上的浏览器打开相应网页；此时的网络访问由浏览器完成，属于您主动发起的操作，本应用本身不传输您的任何数据。</li>
+  </ul>
+
+  <h2>四、数据在您手机上的存储</h2>
+  <ul>
+    <li>本应用仅在本地保存一个“是否已同意本隐私政策”的开关（应用私有目录，卸载即删除）。</li>
+    <li>生成的码图片：只有在您主动点击「保存到相册」后才会写入系统相册，之后由您自行管理与删除。</li>
+    <li>分享时的临时图片文件保存在应用缓存目录中，由系统按需清理；您主动发送给其他应用后的使用行为，受该应用自身的隐私政策约束，与本应用无关。</li>
+    <li>识别结果只显示在界面上，或被您手动复制到剪贴板，不会写入任何文件。</li>
+    <li>本应用已关闭系统云备份（allowBackup=false），您的应用数据不会被同步到云端。</li>
+  </ul>
+
+  <h2>五、未成年人保护</h2>
+  <p>本应用不面向未成年人单独收集任何信息。未成年人应在监护人指导下使用本应用。</p>
+
+  <h2>六、您的权利</h2>
+  <p>由于本应用不收集个人信息，您无需申请查阅、更正或删除数据。您可以通过以下方式行使权利：</p>
+  <ul>
+    <li>清除应用数据或卸载本应用，即可删除同意记录及缓存文件；</li>
+    <li>在系统设置中关闭相机权限，即可撤回对相机使用的授权；</li>
+    <li>如仍有疑问，可通过下方联系方式与我们联系，我们将在 15 个工作日内答复。</li>
+  </ul>
+
+  <h2>七、政策更新</h2>
+  <p>若本政策发生实质性变更，本应用会在新版本中重新向您展示隐私说明并征得同意，同时更新本页面的版本号与生效日期。</p>
+
+  <h2>八、联系方式</h2>
+  <p>开发者：个人开发者 LHCE<br>
+     联系邮箱：<a href="mailto:3926701838@qq.com">3926701838@qq.com</a><br>
+     应用包名：com.lhce.codetool</p>
+</main>
+</body>
+</html>
